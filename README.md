@@ -1,4 +1,4 @@
-# Il2CppDumper — Free Fire support (armeabi-v7a + arm64-v8a)
+# Il2CppDumper — Free Fire support (armeabi-v7a + arm64-v8a).
 
 A fork of [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper) (base commit `4741d46`)
 that dumps `com.dts.freefireth` / `com.dts.freefiremax` **complete, on both ABIs, straight from the
